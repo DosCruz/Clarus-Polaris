@@ -160,6 +160,7 @@ html {
     flex-direction: row;
     justify-content: space-between;
     width: 80%;
+    margin-left: 20%;
 }
 
 .socialIcons {
@@ -170,6 +171,7 @@ html {
     padding: 15px;
     border: solid #F5F6F9 2px;
     border-radius: 30px;
+    margin-left: 20%;
 }
 
 h1{
@@ -179,6 +181,17 @@ h1{
 .bi, .fa {
     color: #F5F6F9;
     font-size: 1.5rem;
+}
+
+.custom-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    fill: currentColor;
+    filter: 
+        drop-shadow(0 0 7px rgba(0, 0, 0, 1))
+        drop-shadow(0 0 14px rgba(0, 0, 0, 1))
+        drop-shadow(0 0 25px rgba(0, 0, 0, 1))
+        drop-shadow(0 0 45px rgba(0, 0, 0, 1));
 }
 
 a {
