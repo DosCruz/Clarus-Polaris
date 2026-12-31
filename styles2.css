@@ -30,19 +30,22 @@
     }
 
     .leftContent {
-        
         background-size: cover;
         background-position: center;
         width: 100%;
+        order: 1;
     }
 
     .rightContent {
         width: 100%;
+        order: 2;
     }
 
     .socialIcons, .miniSocialIcons {
         margin: 15px;
     }
+
+
 }
 
 /* tablet */
@@ -78,10 +81,12 @@
 
     .leftContent {
         width: 80%;
+        order: 1;
     }
 
     .rightContent {
         width: 80%;
+        order: 2;
     }
 
     .socialIcons, .miniSocialIcons {
@@ -117,6 +122,10 @@
     .rightContent {
         height: 90vh;
         width: 40%;
+    }
+
+    .miniSocialIcons, .socialIcons {
+        margin-right: 20%;
     }
 }
 
@@ -161,7 +170,6 @@ html {
     flex-direction: row;
     justify-content: space-between;
     width: 80%;
-    margin-right: 20%;
 }
 
 .socialIcons {
@@ -172,7 +180,6 @@ html {
     padding: 15px;
     border: solid #F5F6F9 2px;
     border-radius: 30px;
-    margin-right: 20%;
 }
 
 h1{

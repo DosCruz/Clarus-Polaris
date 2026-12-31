@@ -118,6 +118,10 @@
         height: 90vh;
         width: 40%;
     }
+
+    .miniSocialIcons, .socialIcons {
+        margin-left: 20%;
+    }
 }
 
 html {
@@ -161,7 +165,6 @@ html {
     flex-direction: row;
     justify-content: space-between;
     width: 80%;
-    margin-left: 20%;
 }
 
 .socialIcons {
@@ -172,7 +175,6 @@ html {
     padding: 15px;
     border: solid #F5F6F9 2px;
     border-radius: 30px;
-    margin-left: 20%;
 }
 
 h1{
